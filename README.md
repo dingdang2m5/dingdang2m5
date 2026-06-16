@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Hao Ding 👋
 
-<!--
-**dingdang2m5/dingdang2m5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student focused on systems, performance analysis, caching, and practical engineering.
 
-Here are some ideas to get you started:
+<a href="https://dingdang2m5.github.io">
+  <img src="https://img.shields.io/badge/Visit%20My%20Personal%20Homepage-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit My Personal Homepage" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Links
+
+- Personal Homepage: <https://dingdang2m5.github.io>
+- GitHub: <https://github.com/dingdang2m5>
+- Email: <haodingcs@gmail.com>
